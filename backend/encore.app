@@ -1,0 +1,1 @@
+{"id": "licensing-platform-8392", "lang": "typescript"}
